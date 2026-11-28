@@ -1,0 +1,60 @@
+name: Reportar un problema / Report a problem / Reportar um problema
+description: Un bug de la ISO, del instalador o de la app de bienvenida de Core Linux
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Busca antes en la [wiki](https://archlatam.github.io/wiki/) y en los issues existentes. Puedes escribir en español, English o português.
+        No publiques contraseñas, claves ni datos personales.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la ISO / ISO version
+      placeholder: Core-2026.11.27
+    validations:
+      required: true
+  - type: dropdown
+    id: session
+    attributes:
+      label: ¿Live o sistema instalado? / Live or installed?
+      options:
+        - Sesión Live / Live session
+        - Sistema ya instalado / Installed system
+    validations:
+      required: true
+  - type: dropdown
+    id: desktop
+    attributes:
+      label: Escritorio / Desktop
+      options:
+        - KDE Plasma
+        - GNOME
+        - No aplica / N/A
+  - type: dropdown
+    id: bootloader
+    attributes:
+      label: Gestor de arranque / Bootloader
+      options:
+        - GRUB
+        - Limine
+        - No aplica / N/A
+  - type: textarea
+    id: what
+    attributes:
+      label: Qué intentaste hacer y qué error viste / What you tried and what error you saw
+      description: Pega el error como texto. Si falla el instalador, ejecuta `calamares` en una terminal y copia la salida.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware (si parece de drivers) / Hardware (if driver-related)
+      description: Por ejemplo la salida de `lspci -nn` (GPU, Wi-Fi).
+      render: shell
+  - type: textarea
+    id: system
+    attributes:
+      label: Versión del sistema y del kernel / System and kernel version
+      description: Salida de `cat /etc/os-release && uname -r`
+      render: shell

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Preguntas generales / General questions / Perguntas gerais
+    url: https://discord.gg/4r8AmxSB2B
+    about: Para dudas y conversación, usa el Discord de la comunidad.
+  - name: Wiki
+    url: https://archlatam.github.io/wiki/
+    about: Guías de instalación, máquinas virtuales y más.
