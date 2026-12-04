@@ -23,7 +23,7 @@ This is where problems with **Core Linux** (the Arch-based ISO from the ArchLata
 
 A good report gets solved faster. Include:
 
-- **ISO version** (for example `Core-2026.11.27`).
+- **ISO version** (for example `Core-2.1`).
 - **Whether it is a Live session or an installed system**, and which bootloader (GRUB or Limine) and desktop (KDE Plasma or GNOME) you use.
 - **What you tried to do and what error you saw.** Paste the error as text; a screenshot helps but does not replace it.
 - **Your hardware** if the problem looks driver-related (GPU, Wi‑Fi), for example the output of `lspci -nn`.

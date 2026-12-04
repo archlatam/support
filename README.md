@@ -16,14 +16,14 @@ Aquí se reportan los problemas de **Core Linux** (la ISO basada en Arch de la c
 ## Antes de abrir un issue
 
 1. Busca en la [wiki](https://archlatam.github.io/wiki/) y en los [issues existentes](https://github.com/archlatam/support/issues?q=is%3Aissue): puede que ya esté resuelto.
-2. Verifica que descargaste bien la ISO (`sha256sum -c Core-AAAA.MM.DD-x86_64.iso.sha256` debe mostrar `OK`).
+2. Verifica que descargaste bien la ISO (`sha256sum -c Core-2.1-x86_64.iso.sha256` debe mostrar `OK`).
 3. Usa la última versión publicada de Core.
 
 ## Cómo reportar un problema
 
 Un buen reporte se resuelve más rápido. Incluye:
 
-- **Versión de la ISO** (por ejemplo `Core-2026.11.27`).
+- **Versión de la ISO** (por ejemplo `Core-2.1`).
 - **Si es sesión Live o un sistema ya instalado**, y qué gestor de arranque (GRUB o Limine) y escritorio (KDE Plasma o GNOME) usas.
 - **Qué intentaste hacer y qué error viste.** Pega el error como texto; una captura ayuda, pero no la reemplaza.
 - **Tu hardware** si el problema parece de drivers (GPU, Wi‑Fi), por ejemplo la salida de `lspci -nn`.
